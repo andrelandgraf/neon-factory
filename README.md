@@ -25,7 +25,7 @@ Built on Neon:
 
 The agents are [Pi](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) running in [Freestyle](https://freestyle.sh) VMs, one VM per job.
 
-[neon-todo-factory](https://github.com/andrelandgraf/neon-todo-factory) is this template deployed against [neon-todo](https://github.com/andrelandgraf/neon-todo).
+[neon-todo-factory](https://github.com/neon-solutions/neon-todo-factory) is this template deployed against [neon-todo](https://github.com/neon-solutions/neon-todo).
 
 ## How it works
 
